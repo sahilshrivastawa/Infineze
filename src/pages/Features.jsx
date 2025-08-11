@@ -1,98 +1,52 @@
-// import React from "react";
-// import FeatureImg from "../assets/hero.jpg"; // Ensure the image is placed in src/assets/
-
-// const Features = () => {
-//   return (
-//     <div className="w-full bg-white py-16">
-//       <div className="max-w-7xl mx-auto px-4 flex flex-col md:flex-row items-center gap-10">
-        
-//         {/* Left: Content - 2/5 */}
-//         <div className="w-full md:w-2/5">
-//           <h2 className="text-3xl font-bold mb-4 text-gray-800">Our Feature Topic</h2>
-//           <p className="text-gray-600 text-lg">
-//             Home - Brand Message 
-
-// At INFINEZE, we believe wealth is not just built with money — it’s built with trust, discipline, and courage.
-
-// In a world full of noise, we offer clarity.
-// Where most chase the trend, we stay rooted in research.
-// And when markets shake, we don’t panic — we hedge, we adapt, we lead.
-
-// We don’t manage investments —
-// We take responsibility for your financial journey.
-
-// Whether you’re just starting or scaling your wealth, INFINEZE gives you high-conviction strategies, backed by logic, risk control, and integrity.
-// No pooled funds. No hidden agendas. Your money stays in your account — and we grow it together, with full transparency.
-
-// This isn’t just about investing.
-// It’s about building something real — for your future, your family, and your legacy.
-
-// INFINEZE
-// Trust. Growth. Success.
-//           </p>
-//         </div>
-
-//         {/* Right: Image - 3/5 */}
-//         <div className="w-full md:w-4/5">
-//           <img
-//             src={FeatureImg}
-//             alt="Feature"
-//             className="w-full h-auto object-cover rounded-lg shadow-md"
-//           />
-//         </div>
-//       </div>
-//     </div>
-//   );
-// };
-
-// export default Features;
-
-
 import React from "react";
 import featureImage from "../assets/prespective.jpg"; // Replace with your image path
 
 const Features = () => {
   return (
-    <section className="w-full mt-8 mb-8" style={{ backgroundColor: "#4F4F4D" }}>
+    <section className="w-full mt-10 mb-8" style={{ backgroundColor: "#4F4F4D" }}>
+
       <div className="flex flex-col md:flex-row w-full min-h-[500px]">
+
         {/* Left: Content */}
-        <div className="w-full md:w-4/5 flex items-center justify-center px-8 py-8">
-          <div className="max-w-md text-[#F5F2E9]">
-            <h2 className="text-3xl md:text-4xl font-bold mb-8">
+        <div className="w-full md:w-4/5 flex items-center justify-center px-4 sm:px-6 md:px-8 py-6 sm:py-8">
+          <div className="max-w-full text-[#F5F2E9]">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-4 sm:mb-6 md:mb-8 text-center">
               OUR PRESPECTIVE
             </h2>
-            <p className="text-base md:text-lg leading-relaxed">
-              Home - Brand Message
 
-At INFINEZE, we believe wealth is not just built with money — it is built with trust, discipline, and courage.
+            <p className="text-sm sm:text-base md:text-lg leading-relaxed mb-4 sm:mb-5 md:mb-6">
+              At INFINEZE, we believe wealth is not made by money alone. It is built on trust, discipline and courage.
+              <br />
+              In a world full of noise, we bring clarity. While others follow the crowd, we stay focused on research.
+              In times of market change, we don’t panic, we protect, adapt and lead.
+              <br />
+              We don’t just invest - we take full responsibility for your financial journey.
+            </p>
 
-In a world full of noise, we offer clarity.
-Where most chase the trend, we stay rooted in research.
-And when markets shake, we do not panic — we hedge, we adapt, we lead.
+            <p className="text-sm sm:text-base md:text-lg leading-relaxed mb-4 sm:mb-5 md:mb-6">
+              Whether you’re growing capital, protecting assets or planning for the future, we make every plan match your
+              personal risk level and long-term goals. We place investments carefully, watch the markets closely and keep
+              funds flexible - always with honesty and clear communication.
+            </p>
 
-We do not manage investments —
-We take responsibility for your financial journey.
-
-Whether you are just starting or scaling your wealth, INFINEZE gives you high-conviction strategies, backed by logic, risk control, and integrity.
-No pooled funds. No hidden agendas. Your money stays in your account — and we grow it together, with full transparency.
-
-This is not just about investing.
-It is about building something real — for your future, your family, and your legacy.
-
-INFINEZE
-Trust. Growth. Success.
+            <p className="text-sm sm:text-base md:text-lg leading-relaxed">
+              INFINEZE offers strong, well-researched strategies built on common sense, risk control, and integrity.
+              No mutual funds. No hidden motives. Your money stays in your account and we grow it together with full transparency.
+              <br />
+              This is not just about investing. It’s about building something meaningful for your future, your family and your legacy.
             </p>
           </div>
         </div>
 
         {/* Right: Image */}
-        <div className="w-full md:w-3/5">
+        <div className="w-full md:w-3/5 flex justify-center overflow-hidden">
           <img
             src={featureImage}
             alt="Feature"
-            className="w-full h-[400px] md:h-[557px] object-cover object center"
+            className="w-full h-56 xs:h-64 sm:h-80 md:h-[557px] object-cover rounded-md"
           />
         </div>
+
       </div>
     </section>
   );

@@ -1,40 +1,42 @@
 import React from "react";
-import heroImage from "../assets/INFIN.png"; // ✅ Use hero.jpg as requested
+
+import heroImage from "../assets/black.png"; // ✅ Use hero.jpg as requested
 
 const Why = () => {
   return (
-    <section className="w-full bg-black pt-20 pb-28 px-6 mt-8" style={{backgroundColor: "#F5F2E9",color: "#4E4E4C"}}>
-      <div className="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-10">
-        
+    <section
+      className="w-full bg-[#F5F2E9] pt-10 sm:pt-16 md:pt-20 pb-10 sm:pb-16 md:pb-20 px-2 xs:px-4 sm:px-6 mt-10 sm:mt-10 text-[#4E4E4C]"
+    >
+      <div className="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-8 md:gap-10">
         {/* Left Content - 60% */}
-        <div className="md:w-3/5 w-full">
-          <h2 className="text-3xl md:text-4xl font-bold mb-6 text-gray-900">
-            Why Choose INFINEZE?
+        <div className="md:w-3/5 w-full md:-ml-16 -ml-0">
+          <h2 className="text-3xl md:text-4xl font-bold mb-6 text-[#4E4E4C]">
+            Why Choose INFINEZE
           </h2>
 
-          <p className="text-lg mb-4">
-            INFINEZE: where conviction meets discipline. We invest capital with rigorous research, risk management, and high-conviction approaches aligned to your objectives.
+          <p className="text-lg mb-4 leading-relaxed">
+            INFINEZE: where discipline meets conviction. We invest capital with research-driven rigor, risk management, and high-conviction strategies that are designed to meet your goals.
             <br />
             <br />
-            Select INFINEZE. Build your legacy.
+            Choose INFINEZE. Create your legacy.
           </p>
 
-          <ul className="list-disc list-inside text-gray-700 space-y-2">
-            <li>✅ Equity & derivative strategies grounded in research.</li>
-            <li>✅ Hedged, customized portfolio management.</li>
-            <li>✅ Clear performance with tangible outcomes.</li>
-            <li>✅ Synthesis of clever technology & human intuition.</li>
-            <li>✅ Confidential, client-centric approach.</li>
-            <li>✅ More than luck, your wealth deserves a strategy.</li>
+          <ul className="list-disc list-inside space-y-0.5  text-lg leading-relaxed">
+            <li>Research-driven equity & derivative strategies.</li>
+            <li>Customized, hedged portfolio management.</li>
+            <li>Transparency of performance with real results.</li>
+            <li>Combinations of smart technology & human insight.</li>
+            <li>Confidential, client-focused approach.</li>
+            <li>Better than chance, your wealth is worth a strategy.</li>
           </ul>
         </div>
 
         {/* Right Image - 40% */}
-        <div className="md:w-2/5 w-full flex justify-center">
+        <div className="md:w-2/5 w-full flex justify-center mt-8 md:mt-0">
           <img
             src={heroImage}
             alt="INFINEZE Visual"
-            className="w-full max-w-md object-contain rounded-lg shadow-xl"
+            className="w-4/5 xs:w-3/4 sm:w-2/3 md:w-full max-w-xs sm:max-w-md object-contain rounded-lg shadow-xl ml-0 md:ml-auto md:translate-x-24"
           />
         </div>
       </div>
