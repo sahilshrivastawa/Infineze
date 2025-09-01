@@ -3,15 +3,15 @@ import React from 'react';
 const Terms = () => {
   return (
     <div
-      className="min-h-screen mt-8 pt-24 pb-12 px-4"
+      className="min-h-screen mt-8 pt-24 pb-12 px-4 text-lg"
       style={{
-        background: 'linear-gradient(to right, #F5F2E9, #4F4F4D)',
+        background: '#F5F2E9',
         color: '#4E4E4C',
       }}
     >
       <div className="max-w-4xl mx-auto">
         <h1 className="text-4xl font-bold mb-6 text-center">📜 Terms & Conditions</h1>
-        <p className="text-sm text-center mb-10">Infineze.com | Last Updated: [Insert Date]</p>
+        <p className="text-sm text-center mb-10">Infineze.com | Last Updated: 01/01/2025</p>
 
         <p className="mb-6">
           By using our website and services, you agree to abide by the following Terms & Conditions.

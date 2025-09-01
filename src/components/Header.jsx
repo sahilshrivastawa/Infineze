@@ -9,7 +9,7 @@ export default function Header() {
   const navLinks = [
     { name: 'Home', to: '/' },
     { name: 'About Us', to: '/about' },
-    { name: 'Service', to: '/service' },
+    { name: 'Service', to: '/service/' },
     { name: 'Blogs', to: '/blogs' },
     { name: 'Performance Report', to: '/report' },
   ];
@@ -24,8 +24,8 @@ export default function Header() {
 
   return (
     <header className="fixed top-0 left-0 w-full bg-[#E4E2DA] text-[#3F3F3D] z-20 shadow-sm">
-      <div className="w-full h-20 xs:h-20 sm:h-20 flex items-center justify-between overflow-hidden px-0">
-        {/* Logo Section - flush left, no padding/margin */}
+      <div className="w-full h-20 xs:h-20 sm:h-20 flex items-center justify-between overflow-hidden px-2">
+        {/* Logo Section */}
         <div className="flex-1 flex justify-start items-center pl-0 m-0 ml-0 w-full">
           <a href="/" onClick={() => window.location.reload()} className="block m-0 p-0">
             <img
@@ -37,14 +37,15 @@ export default function Header() {
           </a>
         </div>
 
-        {/* Desktop Navbar - flush right */}
+        {/* Desktop Navbar */}
         <div className="hidden md:flex flex-1 justify-end items-center space-x-3 sm:space-x-6 pr-2 lg:pr-6">
           <nav className="flex space-x-3 sm:space-x-6">
             {navLinks.map((link) => (
               <Link
                 key={link.name}
                 to={link.to}
-                className="text-[#3F3F3D] hover:text-[#007AFF] transition text-base lg:text-lg"
+                className="text-[#3F3F3D] hover:text-[#007AFF] hover:underline transition text-base lg:text-lg"
+                style={{ textDecorationColor: '#007AFF' }}
               >
                 {link.name}
               </Link>
@@ -74,7 +75,8 @@ export default function Header() {
             <Link
               key={link.name}
               to={link.to}
-              className="block text-base xs:text-lg py-2 hover:text-black transition"
+              className="block text-base xs:text-lg py-2 hover:text-black hover:underline transition"
+              style={{ textDecorationColor: '#007AFF' }}
               onClick={() => setMenuOpen(false)}
             >
               {link.name}
@@ -84,7 +86,8 @@ export default function Header() {
           {/* Login Link */}
           <Link
             to="/login"
-            className="block text-base xs:text-lg py-2 hover:text-black items-center space-x-2"
+            className="block text-base xs:text-lg py-2 hover:text-black hover:underline items-center space-x-2"
+            style={{ textDecorationColor: '#007AFF' }}
             onClick={() => setMenuOpen(false)}
           >
             <span>Login</span>

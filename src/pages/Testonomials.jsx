@@ -47,7 +47,7 @@ const testimonials = [
 const Testimonial = () => {
   return (
     <section
-      className="w-full py-10 px-4 mt-10 mb-8"
+      className="w-full py-10 px-4 mt-10 mb-10"
       style={{ backgroundColor: "#F5F2E9", color: "#4F4F4D" }}
     >
       {/* Heading */}

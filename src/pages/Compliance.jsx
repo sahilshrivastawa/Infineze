@@ -5,13 +5,13 @@ const Compliance = () => {
     <div
       className="min-h-screen mt-8 pt-24 pb-12 px-4"
       style={{
-        background: 'linear-gradient(to right, #F5F2E9, #4F4F4D)',
+        background: '#F5F2E9',
         color: '#4E4E4C',
       }}
     >
       <div className="max-w-4xl mx-auto">
         <h1 className="text-4xl font-bold mb-6 text-center">🛡️ Compliance Policy</h1>
-        <p className="text-sm text-center mb-10">Infineze.com | Effective Date: [Insert Date]</p>
+        <p className="text-sm text-center mb-10">Infineze.com | Effective Date: 01/01/2025</p>
 
         <p className="mb-6">
           At Infineze, we are committed to operating with transparency, ethical integrity, and regulatory awareness
